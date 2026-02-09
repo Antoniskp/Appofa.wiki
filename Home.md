@@ -1,7 +1,7 @@
 Welcome to the Appofa wiki!
 
-`Complete Clean Update Script`
-`For copy-paste convenience:`
+Complete Clean Update Script
+For copy-paste convenience:
 
 `# Navigate to application directory`
 `cd /var/www/Appofa`
