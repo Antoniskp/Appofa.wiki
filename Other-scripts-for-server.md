@@ -1,8 +1,8 @@
 
 
-pm2 flush
+pm2 flush</br>
 
 
-pm2 logs newsapp-backend    # Backend logs
-pm2 logs newsapp-frontend   # Frontend logs
+pm2 logs newsapp-backend    # Backend logs </br>
+pm2 logs newsapp-frontend   # Frontend logs</br>
 pm2 logs                      # All logs
