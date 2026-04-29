@@ -49,3 +49,19 @@ pm2 logs appofa --lines 200
 
 pm2 status
 ```
+
+Yes — to clear all PM2 logs, run:
+
+bash
+pm2 flush
+That deletes/empties logs for all PM2 apps.
+
+If you also want to remove old rotated log files from disk, run:
+
+bash
+rm -f ~/.pm2/logs/*
+Recommended order:
+
+bash
+pm2 flush
+rm -f ~/.pm2/logs/*
