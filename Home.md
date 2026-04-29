@@ -35,3 +35,17 @@ pm2 save
 # Reload nginx (only if config changed)
 # sudo nginx -t && sudo systemctl reload nginx
 ```
+
+For error logs
+```bash
+
+pm2 list
+pm2 logs --lines 200
+
+# or
+pm2 logs appofa --lines 200
+
+# If you don’t know the process name:
+
+pm2 status
+```
