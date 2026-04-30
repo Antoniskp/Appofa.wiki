@@ -63,3 +63,13 @@ pm2 flush
 rm -f ~/.pm2/logs/*
 
 ```
+
+Server match github main
+```bash
+
+git fetch origin
+git reset --hard origin/main
+
+
+```
+
