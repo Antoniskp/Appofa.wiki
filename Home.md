@@ -3,6 +3,9 @@ Welcome to the Appofa wiki!
 #### Complete Clean Update Script
 
 For copy-paste convenience:
+```bash
+cd /var/www/Appofa && ./scripts/deploy.sh
+```
 
 ```bash
 # Navigate to application directory
